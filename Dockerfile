@@ -37,7 +37,7 @@ RUN unzip usermgt.war \
     && rm usermgt.war \
     && chmod +x WEB-INF/cipher.sh
 
-FROM registry.cloudogu.com/official/java:8.492.09-1
+FROM registry.cloudogu.com/official/java:8.512.01-1
 
 ARG TOMCAT_VERSION
 
