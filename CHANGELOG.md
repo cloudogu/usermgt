@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Changed
-- [#269] Update base image to v8.512.01-1 to get doguctl v0.17.2 and OpenJDK 8u512
+- [#269] Update base image to v8.514.01-1 to get doguctl v0.17.2, OpenJDK 8u514 and Alpine 3.25
 
 ### Security
 - [#269] Fix [CVE-2026-111943](https://avd.aquasec.com/nvd/2026/cve-2026-111943/) in doguctl
