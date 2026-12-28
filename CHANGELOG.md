@@ -7,9 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Changed
 - [#269] Update base image to v8.514.01-1 to get doguctl v0.17.2, OpenJDK 8u514 and Alpine 3.25
+- [#271] Update Tomcat to v9.0.125
 
 ### Security
 - [#269] Fix [CVE-2026-111943](https://avd.aquasec.com/nvd/2026/cve-2026-111943/) in doguctl
+- [#271] Fix [CVE-2026-118028](https://avd.aquasec.com/nvd/2026/cve-2026-118028/) in Tomcat
 - [#269] Fix OpenJDK vulnerabilities from the July and August 2026 security updates, e.g. [CVE-2026-47057](https://avd.aquasec.com/nvd/2026/cve-2026-47057/) and [CVE-2026-47063](https://avd.aquasec.com/nvd/2026/cve-2026-47063/)
 
 ## [v1.25.0-2] - 2026-11-27
