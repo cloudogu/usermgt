@@ -6,6 +6,9 @@ Technical details on a release can be found in the corresponding [Changelog](htt
 
 ## [Unreleased]
 
+## [v1.25.0-3] - 2026-12-28
+We have only made technical changes. You can find more details in the changelogs.
+
 ## [v1.25.0-2] - 2026-11-27
 ### Added
 - added documentation for description on pats and technical accounts
