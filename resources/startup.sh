@@ -121,7 +121,7 @@ configureLDAP() {
 copyConfigurationResources() {
   mkdir -p "${UNIVERSEADM_HOME}"
 
-  cp -rf "${APP_CONFIG_RESOURCE_SRC}"/* "${UNIVERSEADM_HOME}"
+  cp -Rf "${APP_CONFIG_RESOURCE_SRC}"/* "${UNIVERSEADM_HOME}"
 }
 
 renderTemplates() {
