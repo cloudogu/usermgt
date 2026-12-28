@@ -5,9 +5,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [v1.25.0-3] - 2026-12-28
 ### Changed
 - [#269] Update base image to v8.514.01-1 to get doguctl v0.17.2, OpenJDK 8u514 and Alpine 3.25
 - [#271] Update Tomcat to v9.0.125
+
+### Fixed
+- Fix links to the Cloudogu documentation
 
 ### Security
 - [#269] Fix [CVE-2026-111943](https://avd.aquasec.com/nvd/2026/cve-2026-111943/) in doguctl
