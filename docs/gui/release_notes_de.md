@@ -2,9 +2,12 @@
 
 Im Folgenden finden Sie die Release Notes für das User Management. 
 
-Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/docs/dogus/usermgt/CHANGELOG/).
+Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/ecosystem/operations-manual/dogus/user-management/changelog).
 
 ## [Unreleased]
+
+## [v1.25.0-3] - 2026-12-28
+Wir haben nur technische Änderungen vorgenommen. Näheres finden Sie in den Changelogs.
 
 ## [v1.25.0-2] - 2026-11-27
 ### Hinzugefügt

@@ -1,5 +1,5 @@
-ARG TOMCAT_VERSION=9.0.121
-ARG TOMCAT_SHA256=d1a804502cddfd1c1436c1c37809ed4cb807a9c64a8a35fe1747d3ba9a0edeab
+ARG TOMCAT_VERSION=9.0.125
+ARG TOMCAT_SHA256=cdde875a3114caf1138dd24c83cc97e7c4a45d23e6954d71b538fb4607f211e0
 
 FROM eclipse-temurin:8-jdk AS builder
 
@@ -37,12 +37,12 @@ RUN unzip usermgt.war \
     && rm usermgt.war \
     && chmod +x WEB-INF/cipher.sh
 
-FROM registry.cloudogu.com/official/java:8.492.09-1
+FROM registry.cloudogu.com/official/java:8.514.01-1
 
 ARG TOMCAT_VERSION
 
 LABEL NAME="official/usermgt" \
-   VERSION="1.25.0-2" \
+   VERSION="1.25.0-3" \
    maintainer="hello@cloudogu.com"
 
 # mark as webapp for nginx
