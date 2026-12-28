@@ -42,7 +42,7 @@ FROM registry.cloudogu.com/official/java:8.514.01-1
 ARG TOMCAT_VERSION
 
 LABEL NAME="official/usermgt" \
-   VERSION="1.25.0-2" \
+   VERSION="1.25.0-3" \
    maintainer="hello@cloudogu.com"
 
 # mark as webapp for nginx

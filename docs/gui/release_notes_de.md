@@ -6,6 +6,9 @@ Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https
 
 ## [Unreleased]
 
+## [v1.25.0-3] - 2026-12-28
+Wir haben nur technische Änderungen vorgenommen. Näheres finden Sie in den Changelogs.
+
 ## [v1.25.0-2] - 2026-11-27
 ### Hinzugefügt
 - Dokumentation der Beschreibungstexte für PATs und technische Konten

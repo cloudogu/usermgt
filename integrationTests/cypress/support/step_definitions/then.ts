@@ -310,7 +310,7 @@ Then("the account page for user {string} is shown", function (username: string) 
 
 Then("the user import page is shown", function () {
     cy.get('h1').contains("User import")
-    cy.get('p').invoke('find','a').invoke('attr', 'href').should('match', /(https:\/\/docs\.cloudogu\.com\/en\/usermanual\/usermanagement\/)|(https:\/\/docs\.cloudogu\.com\/de\/usermanual\/usermanagement\/)/)
+    cy.get('p').invoke('find','a').invoke('attr', 'href').should('match', /(https:\/\/classic-docs\.cloudogu\.com\/en\/usermanual\/usermanagement\/)|(https:\/\/classic-docs\.cloudogu\.com\/de\/usermanual\/usermanagement\/)/)
     cy.get('input[data-testid="userImport-input"]').should('be.visible')
     cy.get('button[data-testid="upload-button"]').should('be.visible')
     cy.get('button[data-testid="upload-button"]').should('be.disabled')
